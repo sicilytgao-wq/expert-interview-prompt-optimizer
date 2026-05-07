@@ -1,0 +1,11 @@
+{
+  "name": "expert-interview-prompt-optimizer",
+  "description": "将专家访谈逐字稿整理为结构化、高保真、可追溯的访谈纪要，支持中英双语输出与提示词持续自优化。适用于管理咨询、行业研究、尽职调查等场景。",
+  "author": {
+    "name": "Strategic Consulting Team"
+  },
+  "version": "1.0.0",
+  "homepage": "https://github.com/sicilytgao-wq/expert-interview-prompt-optimizer",
+  "repository": "https://github.com/sicilytgao-wq/expert-interview-prompt-optimizer",
+  "keywords": ["interview", "minutes", "memo", "transcript", "consulting", "Chinese"]
+}
